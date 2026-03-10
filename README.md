@@ -82,32 +82,25 @@ class PangXianggang:
 
 </div>
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/pangxianggang/openclaw-workspace">
-        <img align="center" width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=openclaw-workspace&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=ff7b72&text_color=c9d1d9&show_owner=true" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/pangxianggang/coai">
-        <img align="center" width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=coai&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=ff7b72&text_color=c9d1d9&show_owner=true" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/pangxianggang/MNN">
-        <img align="center" width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=MNN&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=ff7b72&text_color=c9d1d9&show_owner=true" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/pangxianggang/serena">
-        <img align="center" width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=serena&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=ff7b72&text_color=c9d1d9&show_owner=true" />
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/pangxianggang/openclaw-workspace">
+  <img width="49%" align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=openclaw-workspace&show_owner=true&theme=react&hide_border=true&bg_color=0d1117" />
+</a>
+
+<a href="https://github.com/pangxianggang/coai">
+  <img width="49%" align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=coai&show_owner=true&theme=react&hide_border=true&bg_color=0d1117" />
+</a>
+
+<br clear="both" />
+
+<a href="https://github.com/pangxianggang/MNN">
+  <img width="49%" align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=MNN&show_owner=true&theme=react&hide_border=true&bg_color=0d1117" />
+</a>
+
+<a href="https://github.com/pangxianggang/serena">
+  <img width="49%" align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=pangxianggang&repo=serena&show_owner=true&theme=react&hide_border=true&bg_color=0d1117" />
+</a>
+
+<br clear="both" />
 
 ---
 
